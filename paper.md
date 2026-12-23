@@ -39,6 +39,12 @@ affiliations:
    ror: 01ryk1543
 date: 16 December 2025
 bibliography: paper.bib
+reviewers:
+- github: jGaboardi
+  given-names: James
+  surname: Gaboardi
+  orcid: "0000-0002-4776-6826"
+
 ---
 
 # Summary
